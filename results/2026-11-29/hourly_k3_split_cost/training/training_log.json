@@ -1,0 +1,58 @@
+[
+  {
+    "label": "fixed_sine_k3_d1_s762041",
+    "status": "finite_candidate",
+    "optimizer_success": false,
+    "optimizer_status": 0,
+    "optimizer_message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 150,
+    "njev": 128,
+    "initial_collocation_mse": 3984.865262846233,
+    "final_collocation_mse": 0.00016704963017758498,
+    "loss_normalization": 63.05465115348015,
+    "optimality": 0.0020377571441569297,
+    "training_seconds": 0.35235918899999774
+  },
+  {
+    "label": "fixed_sine_k3_d1_s762042",
+    "status": "finite_candidate",
+    "optimizer_success": false,
+    "optimizer_status": 0,
+    "optimizer_message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 150,
+    "njev": 125,
+    "initial_collocation_mse": 3984.943016586538,
+    "final_collocation_mse": 6.0591199566180485e-05,
+    "loss_normalization": 63.05465115348015,
+    "optimality": 0.0019353271759828994,
+    "training_seconds": 0.3824187970000139
+  },
+  {
+    "label": "fixed_sine_k3_d2_s762041",
+    "status": "finite_candidate",
+    "optimizer_success": false,
+    "optimizer_status": 0,
+    "optimizer_message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 150,
+    "njev": 135,
+    "initial_collocation_mse": 3982.299680098701,
+    "final_collocation_mse": 2.8720565035788097e-06,
+    "loss_normalization": 63.05465115348015,
+    "optimality": 0.0006244713643160354,
+    "training_seconds": 2.0853429619999986
+  },
+  {
+    "label": "fixed_sine_k3_d2_s762042",
+    "status": "finite_candidate",
+    "optimizer_success": false,
+    "optimizer_status": 0,
+    "optimizer_message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 150,
+    "njev": 122,
+    "initial_collocation_mse": 3988.9979526955767,
+    "final_collocation_mse": 1.2690901167777711e-05,
+    "loss_normalization": 63.05465115348015,
+    "optimality": 0.0011993013329143157,
+    "training_seconds": 1.9127542810000193
+  }
+]

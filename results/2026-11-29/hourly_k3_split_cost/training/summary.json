@@ -1,0 +1,23 @@
+{
+  "expected": 4,
+  "finite_candidates": 4,
+  "optimizer_success": 0,
+  "failures": [],
+  "config_sha256": "8134924019fb8a72cd411dc518811f99b8679821895976f730a0a74bc513757f",
+  "source_sha256": "d7bb8978adc0d6c4d0e57072d1a19f9d78d62ab2e201fc572a2806c5694ff165",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "file_sha256": {
+    "fixed_sine_k3_d1_s762041.json": "ed10bcd19026a8e4028bdea59d0f8c74cff1dee13ef554bb9362ed008ed4bcce",
+    "fixed_sine_k3_d1_s762042.json": "aa61602b4f19dd3230d6ce98c7a03594b692513d417072deb7d8e50e2ea561a6",
+    "fixed_sine_k3_d2_s762041.json": "7413e19efe029545690397e8b1f5d1c411a92c7b1228196dbaec6bbd4295f7f0",
+    "fixed_sine_k3_d2_s762042.json": "cb7e2926494899e42fbdb3dc10e2de2c5524dcfb92f41492156857fa2f9aa99d",
+    "frozen_networks.json": "5b88f218fb47f29cd01cd353a75442cadac6df3e0c9b95d548714d0559147205",
+    "locked_config.json": "8134924019fb8a72cd411dc518811f99b8679821895976f730a0a74bc513757f",
+    "training_log.json": "3c3b5526f08c8c2bdb150d5719964ed778285188fd39d56618928d3fe5ae9dc2"
+  },
+  "scope": "new residual-trained candidates, all planned seeds retained including optimizer budget exhaustion; not iid or universal generalization evidence"
+}

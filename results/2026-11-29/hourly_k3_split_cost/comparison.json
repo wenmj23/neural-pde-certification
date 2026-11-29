@@ -1,0 +1,20 @@
+{
+  "pairs_split1_split4": {
+    "('within', 'within')": 40,
+    "('exceeds', 'exceeds')": 24,
+    "('unknown', 'unknown')": 8
+  },
+  "seconds": {
+    "one": 4.118246909999925,
+    "four": 9.201329328999918
+  },
+  "calls": {
+    "one": 8544,
+    "four": 29696
+  },
+  "attempts": {
+    "one": 171,
+    "four": 156
+  },
+  "errors": []
+}
