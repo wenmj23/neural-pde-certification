@@ -1,0 +1,15 @@
+{
+  "seed": 2026113016,
+  "case_count": 300,
+  "mesh_cells": 4,
+  "x_denominator": 257,
+  "delta_range": [
+    0,
+    9
+  ],
+  "average": "49/90",
+  "correction": "4147/7962624",
+  "control": "zero correction",
+  "precision": "exact Fraction",
+  "stop": "all cases and controlled zero-source cases"
+}

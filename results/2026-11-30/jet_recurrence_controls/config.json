@@ -1,0 +1,10 @@
+{
+  "cases": 200,
+  "seed": 2026113023,
+  "degree": 6,
+  "iv_decimal_digits": 70,
+  "y0_range": "[-8/10,8/10]",
+  "input_jet_range": "numerator -5..5 denominator 1..7",
+  "control": "omit k multiplier in recurrence",
+  "stop": "all configured cases"
+}

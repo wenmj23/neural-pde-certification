@@ -1,0 +1,9 @@
+{
+  "files": 11,
+  "bad": [],
+  "rows": 200,
+  "errors": [],
+  "fault_detected": 200,
+  "manifest_sha256": "c4688af0b1c5eb86775d0afb10bb1d763e8fca388c40db8850536d9305f70e62",
+  "end_utc": "2026-11-30T14:59:53.272949+00:00"
+}

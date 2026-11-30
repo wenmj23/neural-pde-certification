@@ -1,0 +1,10 @@
+{
+  "files": 13,
+  "bad": [],
+  "rows": 303,
+  "errors": [],
+  "fault_detected": 77,
+  "symbolic_checks": true,
+  "manifest_sha256": "1f8f7cd761e5d038f6c32bbe96a99c73f2852c2f3007f11f337db88d3fd2e8bb",
+  "end_utc": "2026-11-30T08:05:51.832568+00:00"
+}
