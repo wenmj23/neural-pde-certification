@@ -1,0 +1,7 @@
+{
+  "zero_correction_wrong": true,
+  "witness_x": "1/100",
+  "witness": "2187352343/90000000000000",
+  "zero_budget": "unknown_simulated",
+  "note": "control concerns shape correction, not total network error"
+}

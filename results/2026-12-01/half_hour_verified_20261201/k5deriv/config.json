@@ -1,0 +1,1 @@
+{"problem":"k5 frozen network derivative cross-backend intervals", "labels":["depth1_k5_seed17","depth2_k5_seed17"],"cells":64,"digits":80,"stop":"128 interval evaluations plus simulated zero budget", "scope":"N derivative only; 2 existing networks, no new training", "variables":"mpmath.iv independent differentiation vs Arb 64-cell enclosures"}

@@ -1,0 +1,1 @@
+{"question":"exact Green moment cell localization on nonuniform meshes", "nodes":["0","1/3","2/3","1"], "mass":"49/90", "upper":"4147/7962624", "cases":24,"stop":"all cases and explicit faults", "arithmetic":"exact rational symbolic", "scope":"synthetic kernel identity, no network training"}
