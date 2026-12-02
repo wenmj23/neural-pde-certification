@@ -1,0 +1,1 @@
+{"question":"exact signed affine residual plus nonzero Dirichlet, cubic solution", "cases":[[1,1,8,-16],[1,-1,0,0],[0,0,2,0],[0,1,-6,12]], "parameters":"a,b,r0,r1 where residual r=r0+r1*x", "stop":"4 fixtures exact integration, all real stationary points in [0,1], 2 omission/sign controls", "arithmetic":"sympy exact"}

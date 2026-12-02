@@ -1,0 +1,4 @@
+{"depth": 0, "bound_exact": "83/72", "pieces": 2, "corners": 64}
+{"depth": 1, "bound_exact": "163/144", "pieces": 4, "corners": 64}
+{"depth": 2, "bound_exact": "649/576", "pieces": 8, "corners": 64}
+{"depth": 3, "bound_exact": "1297/1152", "pieces": 16, "corners": 64}
