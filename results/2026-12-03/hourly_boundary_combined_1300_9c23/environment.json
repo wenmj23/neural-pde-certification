@@ -1,0 +1,11 @@
+{
+  "end_utc": "2026-12-03T12:58:59.305082+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "python_flint": "0.9.0",
+  "remote": "086cd219e42fdb96c6ce1338fffe5367681909bf",
+  "prior_manifest_files_verified": 382,
+  "half_run": "ac28dc59-294c-8322-b891-7abf69a39e60",
+  "half_started": "2026-12-03T12:33:38.482165Z",
+  "half_files_verified": 5,
+  "github_written": false
+}

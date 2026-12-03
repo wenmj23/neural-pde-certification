@@ -1,0 +1,40 @@
+{
+  "run_id": "round_20261203_combined_1300_9c23",
+  "start_utc": "2026-12-03T12:57:48.834819+00:00",
+  "source": [
+    "2/7",
+    "-3/5",
+    "1/9"
+  ],
+  "true_boundary": [
+    "1/4",
+    "-1/8"
+  ],
+  "candidate_boundary_error": [
+    "1/8",
+    "-1/16"
+  ],
+  "models": [
+    "depth1_k1_seed7",
+    "depth3_k1_seed17"
+  ],
+  "methods": [
+    "separate",
+    "combined"
+  ],
+  "mesh": 16,
+  "budgets": [
+    0,
+    16
+  ],
+  "thresholds": [
+    "1",
+    "21/20",
+    "11/10",
+    "6/5"
+  ],
+  "precision_bits": 160,
+  "mode": "cubic moment subdivision=2",
+  "precommit_note": "thresholds exploratory after earlier boundary result; two existing networks, cold paired recomputation, no cache; derivative budget only",
+  "stop": "strict point lower > tol exceeds; certified upper <= tol within; otherwise budget or mesh exhausted unknown"
+}
