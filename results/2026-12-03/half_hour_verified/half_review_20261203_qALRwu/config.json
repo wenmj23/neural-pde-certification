@@ -1,0 +1,1 @@
+{"purpose":"affine Bernstein shift commutes with exact midpoint subdivision; test endpoint contains-zero guard","degrees":[2,3,4,5],"cases_per_degree":50,"seed":73013,"split":"1/2","precision":"fractions exact","budget":"200 independent artificial coefficient vectors, two children; stop after all and negative controls","network":"none","reuse":"none"}

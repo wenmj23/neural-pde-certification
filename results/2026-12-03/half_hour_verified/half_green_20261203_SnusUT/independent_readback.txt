@@ -1,0 +1,1 @@
+12 rows; 48 equations; 12 boundary pairs; 36 C1 joins verified
