@@ -1,0 +1,182 @@
+[
+  {
+    "attempt": 1,
+    "intervals": 16,
+    "status": "finite",
+    "enclosure": {
+      "lower": {
+        "numerator": "0",
+        "denominator": "1",
+        "decimal_outward": "0",
+        "decimal_rounding": "down"
+      },
+      "upper": {
+        "numerator": "3535677978002942551072385848141",
+        "denominator": "1208925819614629174706176",
+        "decimal_outward": "2924644.275634724328465909",
+        "decimal_rounding": "up"
+      },
+      "z_lower": {
+        "numerator": "5329841529543628866322787472961",
+        "denominator": "81129638414606681695789005144064",
+        "decimal_outward": "0.06569536896375514380428694",
+        "decimal_rounding": "down"
+      },
+      "z_upper": {
+        "numerator": "5332610026851178756500800073721",
+        "denominator": "81129638414606681695789005144064",
+        "decimal_outward": "0.06572949332769476474626659",
+        "decimal_rounding": "up"
+      },
+      "remainder_upper": {
+        "numerator": "220979868658803809814668297337",
+        "denominator": "75557863725914323419136",
+        "decimal_outward": "2924644.209905231000771144",
+        "decimal_rounding": "up"
+      },
+      "intervals": 16,
+      "residual_evaluations": 33,
+      "derivative_interval_evaluations": 16
+    },
+    "accuracy_decision": "undetermined",
+    "gap_target_met": false,
+    "goal_met": false,
+    "gap_ratio_upper": null,
+    "elapsed_seconds": 0.027484990999994352
+  },
+  {
+    "attempt": 2,
+    "intervals": 32,
+    "status": "finite",
+    "enclosure": {
+      "lower": {
+        "numerator": "0",
+        "denominator": "1",
+        "decimal_outward": "0",
+        "decimal_rounding": "down"
+      },
+      "upper": {
+        "numerator": "7805872127995916972231323240515",
+        "denominator": "1267650600228229401496703205376",
+        "decimal_outward": "6.157747352930324790840731",
+        "decimal_rounding": "up"
+      },
+      "z_lower": {
+        "numerator": "6403531752786304519073233602673",
+        "denominator": "81129638414606681695789005144064",
+        "decimal_outward": "0.07892962273616400887838019",
+        "decimal_rounding": "down"
+      },
+      "z_upper": {
+        "numerator": "6404712889157679261838281449391",
+        "denominator": "81129638414606681695789005144064",
+        "decimal_outward": "0.07894418136596263607765603",
+        "decimal_rounding": "up"
+      },
+      "remainder_upper": {
+        "numerator": "1926449622275707058441275023217",
+        "denominator": "316912650057057350374175801344",
+        "decimal_outward": "6.078803171564362154763075",
+        "decimal_rounding": "up"
+      },
+      "intervals": 32,
+      "residual_evaluations": 65,
+      "derivative_interval_evaluations": 48
+    },
+    "accuracy_decision": "undetermined",
+    "gap_target_met": false,
+    "goal_met": false,
+    "gap_ratio_upper": null,
+    "elapsed_seconds": 0.04129456700002265
+  },
+  {
+    "attempt": 3,
+    "intervals": 64,
+    "status": "finite",
+    "enclosure": {
+      "lower": {
+        "numerator": "0",
+        "denominator": "1",
+        "decimal_outward": "0",
+        "decimal_rounding": "down"
+      },
+      "upper": {
+        "numerator": "5615811295895886262529069439555",
+        "denominator": "20282409603651670423947251286016",
+        "decimal_outward": "0.2768808739019257635120799",
+        "decimal_rounding": "up"
+      },
+      "z_lower": {
+        "numerator": "1578710884143243865552548985665",
+        "denominator": "20282409603651670423947251286016",
+        "decimal_outward": "0.07783645607171895300894541",
+        "decimal_rounding": "down"
+      },
+      "z_upper": {
+        "numerator": "789394793339621456132412089807",
+        "denominator": "10141204801825835211973625643008",
+        "decimal_outward": "0.07784033640633091533758007",
+        "decimal_rounding": "up"
+      },
+      "remainder_upper": {
+        "numerator": "4037021709216643350264245259941",
+        "denominator": "20282409603651670423947251286016",
+        "decimal_outward": "0.1990405374955948481744999",
+        "decimal_rounding": "up"
+      },
+      "intervals": 64,
+      "residual_evaluations": 129,
+      "derivative_interval_evaluations": 112
+    },
+    "accuracy_decision": "undetermined",
+    "gap_target_met": false,
+    "goal_met": false,
+    "gap_ratio_upper": null,
+    "elapsed_seconds": 0.08302910700001576
+  },
+  {
+    "attempt": 4,
+    "intervals": 128,
+    "status": "finite",
+    "enclosure": {
+      "lower": {
+        "numerator": "5531780986543463777020318216027",
+        "denominator": "81129638414606681695789005144064",
+        "decimal_outward": "0.06818446494576653999926891",
+        "decimal_rounding": "down"
+      },
+      "upper": {
+        "numerator": "7098239087970647178108491134001",
+        "denominator": "81129638414606681695789005144064",
+        "decimal_outward": "0.08749255175643271847554461",
+        "decimal_rounding": "up"
+      },
+      "z_lower": {
+        "numerator": "6314950587375104264099646789323",
+        "denominator": "81129638414606681695789005144064",
+        "decimal_outward": "0.07783777557472945241638490",
+        "decimal_rounding": "down"
+      },
+      "z_upper": {
+        "numerator": "3157534743569503345514581280353",
+        "denominator": "40564819207303340847894502572032",
+        "decimal_outward": "0.07783924112746980605842862",
+        "decimal_rounding": "up"
+      },
+      "remainder_upper": {
+        "numerator": "6265356806653123896634628586359",
+        "denominator": "649037107316853453566312041152512",
+        "decimal_outward": "0.009653310628962912417115994",
+        "decimal_rounding": "up"
+      },
+      "intervals": 128,
+      "residual_evaluations": 257,
+      "derivative_interval_evaluations": 240
+    },
+    "accuracy_decision": "exceeds_tolerance",
+    "gap_target_met": false,
+    "goal_met": true,
+    "gap_ratio_upper": "7098239087970647178108491134001/5531780986543463777020318216027",
+    "elapsed_seconds": 0.1609939630000099
+  }
+]

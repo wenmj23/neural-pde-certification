@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-05T15:01:31.099935+00:00",
+  "runs": 4,
+  "threshold_categories": 12,
+  "derived_zero_budget": 12,
+  "sha256": {
+    "config.json": "710a5b39c71246361d51840104fa8b43ba71ad1cf237f180fcbe645e7b6fac4f",
+    "driver.py": "1b1dfc6f2127043ee7233f450dd3ac8b257104e49912e450c374b7fc45075444",
+    "run.py": "f321fec4eafa8a6a9f25257db4cd7cd5eb5b49742dfbf851d23244036c37f2fe",
+    "prior.jsonl": "1eb4dd985d69e08b31b2df0c46667e3a920fb3a7f686400ca45c94c77eba786d",
+    "results.jsonl": "3b05d3e6599d07d692e2382a723ffb5c2487e0142cc70c87981fd8aae49d53c1",
+    "HANDOFF.md": "9b6d120260c2841207ec916691dc5f2abaabb273572a08040a67145f04bdf9a0",
+    "verify.py": "3b370a1e0c9f746c3feef303d37cdba2f0466e4b9bfb42f75a4c112b9cb2176f"
+  }
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "attempt": 1,
+    "intervals": 16,
+    "status": "finite",
+    "enclosure": {
+      "lower": {
+        "numerator": "0",
+        "denominator": "1",
+        "decimal_outward": "0",
+        "decimal_rounding": "down"
+      },
+      "upper": {
+        "numerator": "7679638515567522016555360908685",
+        "denominator": "1237940039285380274899124224",
+        "decimal_outward": "6203.562589348600606538048",
+        "decimal_rounding": "up"
+      },
+      "z_lower": {
+        "numerator": "60566318841150747541467060361",
+        "denominator": "1267650600228229401496703205376",
+        "decimal_outward": "0.04777840110693460142121334",
+        "decimal_rounding": "down"
+      },
+      "z_upper": {
+        "numerator": "7769445274550993658197829961527",
+        "denominator": "162259276829213363391578010288128",
+        "decimal_outward": "0.04788290337771413635180734",
+        "decimal_rounding": "up"
+      },
+      "remainder_upper": {
+        "numerator": "7679579239404233511049545800729",
+        "denominator": "1237940039285380274899124224",
+        "decimal_outward": "6203.514706445222892401696",
+        "decimal_rounding": "up"
+      },
+      "intervals": 16,
+      "residual_evaluations": 33,
+      "derivative_interval_evaluations": 16
+    },
+    "accuracy_decision": "undetermined",
+    "gap_target_met": false,
+    "goal_met": false,
+    "gap_ratio_upper": null,
+    "elapsed_seconds": 0.02931678400000237
+  },
+  {
+    "attempt": 2,
+    "intervals": 32,
+    "status": "finite",
+    "enclosure": {
+      "lower": {
+        "numerator": "0",
+        "denominator": "1",
+        "decimal_outward": "0",
+        "decimal_rounding": "down"
+      },
+      "upper": {
+        "numerator": "4952282912194393005401871397485",
+        "denominator": "2535301200456458802993406410752",
+        "decimal_outward": "1.953331190512108694750363",
+        "decimal_rounding": "up"
+      },
+      "z_lower": {
+        "numerator": "278586145860945683217063214109",
+        "denominator": "5070602400912917605986812821504",
+        "decimal_outward": "0.05494142980147461071946963",
+        "decimal_rounding": "down"
+      },
+      "z_upper": {
+        "numerator": "4460467991081602347448746170157",
+        "denominator": "81129638414606681695789005144064",
+        "decimal_outward": "0.05497951276803095063044865",
+        "decimal_rounding": "up"
+      },
+      "remainder_upper": {
+        "numerator": "9625786574946185864088196159335",
+        "denominator": "5070602400912917605986812821504",
+        "decimal_outward": "1.898351677744077744119915",
+        "decimal_rounding": "up"
+      },
+      "intervals": 32,
+      "residual_evaluations": 65,
+      "derivative_interval_evaluations": 48
+    },
+    "accuracy_decision": "undetermined",
+    "gap_target_met": false,
+    "goal_met": false,
+    "gap_ratio_upper": null,
+    "elapsed_seconds": 0.04085039799997503
+  },
+  {
+    "attempt": 3,
+    "intervals": 64,
+    "status": "finite",
+    "enclosure": {
+      "lower": {
+        "numerator": "0",
+        "denominator": "1",
+        "decimal_outward": "0",
+        "decimal_rounding": "down"
+      },
+      "upper": {
+        "numerator": "5331208400869970996696241184305",
+        "denominator": "40564819207303340847894502572032",
+        "decimal_outward": "0.1314244339072546281712499",
+        "decimal_rounding": "up"
+      },
+      "z_lower": {
+        "numerator": "8906563653910853003352637121749",
+        "denominator": "162259276829213363391578010288128",
+        "decimal_outward": "0.05489093645650529689618788",
+        "decimal_rounding": "down"
+      },
+      "z_upper": {
+        "numerator": "8910296168951407471282083454359",
+        "denominator": "162259276829213363391578010288128",
+        "decimal_outward": "0.05491393985645563157712895",
+        "decimal_rounding": "up"
+      },
+      "remainder_upper": {
+        "numerator": "6207268717264238257751440641429",
+        "denominator": "81129638414606681695789005144064",
+        "decimal_outward": "0.07651049405079899659412092",
+        "decimal_rounding": "up"
+      },
+      "intervals": 64,
+      "residual_evaluations": 129,
+      "derivative_interval_evaluations": 112
+    },
+    "accuracy_decision": "undetermined",
+    "gap_target_met": false,
+    "goal_met": false,
+    "gap_ratio_upper": null,
+    "elapsed_seconds": 0.08144347000001062
+  }
+]

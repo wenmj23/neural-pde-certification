@@ -1,0 +1,137 @@
+[
+  {
+    "attempt": 1,
+    "intervals": 16,
+    "status": "finite",
+    "enclosure": {
+      "lower": {
+        "numerator": "0",
+        "denominator": "1",
+        "decimal_outward": "0",
+        "decimal_rounding": "down"
+      },
+      "upper": {
+        "numerator": "5774661372286659047420633593423",
+        "denominator": "618970019642690137449562112",
+        "decimal_outward": "9329.468615653097699543293",
+        "decimal_rounding": "up"
+      },
+      "z_lower": {
+        "numerator": "4038771457649666963692883786759",
+        "denominator": "81129638414606681695789005144064",
+        "decimal_outward": "0.04978170168847346289731065",
+        "decimal_rounding": "down"
+      },
+      "z_upper": {
+        "numerator": "8091973728480063513025530734277",
+        "denominator": "162259276829213363391578010288128",
+        "decimal_outward": "0.04987063844119866328451918",
+        "decimal_rounding": "up"
+      },
+      "remainder_upper": {
+        "numerator": "5774630503856603505186163128599",
+        "denominator": "618970019642690137449562112",
+        "decimal_outward": "9329.418745014656500880009",
+        "decimal_rounding": "up"
+      },
+      "intervals": 16,
+      "residual_evaluations": 49,
+      "derivative_interval_evaluations": 16
+    },
+    "accuracy_decision": "undetermined",
+    "gap_target_met": false,
+    "goal_met": false,
+    "gap_ratio_upper": null,
+    "elapsed_seconds": 0.037532285999986925
+  },
+  {
+    "attempt": 2,
+    "intervals": 32,
+    "status": "finite",
+    "enclosure": {
+      "lower": {
+        "numerator": "0",
+        "denominator": "1",
+        "decimal_outward": "0",
+        "decimal_rounding": "down"
+      },
+      "upper": {
+        "numerator": "1820165361911668198454751298111",
+        "denominator": "5070602400912917605986812821504",
+        "decimal_outward": "0.3589643237623922844691813",
+        "decimal_rounding": "up"
+      },
+      "z_lower": {
+        "numerator": "8905574840387487690564609158395",
+        "denominator": "162259276829213363391578010288128",
+        "decimal_outward": "0.05488484242266829112467548",
+        "decimal_rounding": "down"
+      },
+      "z_upper": {
+        "numerator": "4455229483836379927118113270001",
+        "denominator": "81129638414606681695789005144064",
+        "decimal_outward": "0.05491494318103918520275736",
+        "decimal_rounding": "up"
+      },
+      "remainder_upper": {
+        "numerator": "6166854076687577812039476874943",
+        "denominator": "20282409603651670423947251286016",
+        "decimal_outward": "0.3040493805813530992664239",
+        "decimal_rounding": "up"
+      },
+      "intervals": 32,
+      "residual_evaluations": 97,
+      "derivative_interval_evaluations": 48
+    },
+    "accuracy_decision": "undetermined",
+    "gap_target_met": false,
+    "goal_met": false,
+    "gap_ratio_upper": null,
+    "elapsed_seconds": 0.05539947800002665
+  },
+  {
+    "attempt": 3,
+    "intervals": 64,
+    "status": "finite",
+    "enclosure": {
+      "lower": {
+        "numerator": "250805718127891450683730260521",
+        "denominator": "5070602400912917605986812821504",
+        "decimal_outward": "0.04946270645924359502479017",
+        "decimal_rounding": "down"
+      },
+      "upper": {
+        "numerator": "4894881388912059164530168308079",
+        "denominator": "81129638414606681695789005144064",
+        "decimal_outward": "0.06033407130322891454663338",
+        "decimal_rounding": "up"
+      },
+      "z_lower": {
+        "numerator": "2226512231025654575388735795181",
+        "denominator": "40564819207303340847894502572032",
+        "decimal_outward": "0.05488776418914226357840076",
+        "decimal_rounding": "down"
+      },
+      "z_upper": {
+        "numerator": "8909496833814026449384761772107",
+        "denominator": "162259276829213363391578010288128",
+        "decimal_outward": "0.05490901357333024599302280",
+        "decimal_rounding": "up"
+      },
+      "remainder_upper": {
+        "numerator": "1760531888020183759351149688101",
+        "denominator": "324518553658426726783156020576256",
+        "decimal_outward": "0.005425057729898668553610587",
+        "decimal_rounding": "up"
+      },
+      "intervals": 64,
+      "residual_evaluations": 193,
+      "derivative_interval_evaluations": 112
+    },
+    "accuracy_decision": "exceeds_tolerance",
+    "gap_target_met": false,
+    "goal_met": true,
+    "gap_ratio_upper": "4894881388912059164530168308079/4012891490046263210939684168336",
+    "elapsed_seconds": 0.11115824600000224
+  }
+]
