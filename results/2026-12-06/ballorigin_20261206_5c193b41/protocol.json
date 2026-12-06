@@ -1,0 +1,23 @@
+{
+  "run_id": "ballorigin_20261206_5c193b41",
+  "start_utc": "2026-12-06T11:04:45.616362+00:00",
+  "question": "比较原 Arb 球精确中点半径与导出端点，对原始系数包围执行独立精确角点检查",
+  "cases": "reproduce prior two existing networks × cells 0,7,15",
+  "precision_bits": 160,
+  "budget": "24 residual evaluations; 96 corners × 4 coefficients; stop after 6 records or error",
+  "reason_repeat": "预先声明的上轮失败根因诊断，不是新网络、新证书或计时比较",
+  "input_hashes": {
+    "protocol.json": "787de443a0f842bb69696f52844e26ef9f60e0ae067a8456c6e97a589f0adf73",
+    "run.py": "6531bb3288e08ef21938f93985ffb55aaf1ca1fa3a1847a11aa38be44d8c6e92",
+    "failed_run.py": "31517f822f7e817debafe0c6282920242657f06bfdaef961bc53f7bfc1a1e018",
+    "diagnose.py": "e824bb1323f541ff2d1b93c12edb18454983e6d091dcce4dfa01128a012a2421",
+    "failure.json": "88fc536614c720dda56e89e0b14464acd9bd3b4c67c03f5487e507d05f647b33",
+    "failure.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "failure.stderr": "e121c3bf5857d82e9527e554cda003c81d05b71df11a4de3b2d13ab90fccafd1",
+    "results.jsonl": "3f939c184e9d4cc5601238a67434ae18f240706d9cb8acd1e502d5dfbc8499c9",
+    "verify.py": "edf12a9df941e3ea66715b5db206d082ff3f40ae3c6e44552fc32f8205d9ef5d",
+    "readback.json": "91974bd2825274210389113bf290657db3cee130c16d1c454e80aa7fd5b5508c",
+    "HANDOFF.md": "7fc82239420b19c2bbb264681caaad33813728b95c6f5ceaf64278aa3ab062f4",
+    "end.json": "834693b2a634cf2b6acc38f0d1fc6ca8de71f27848230f8d3151e433489b0bb5"
+  }
+}

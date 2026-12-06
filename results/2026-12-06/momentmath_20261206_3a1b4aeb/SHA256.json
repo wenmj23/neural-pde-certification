@@ -1,0 +1,13 @@
+{
+  "protocol.json": "e8cc016d11648d71f6cead2fef3c8d1aabe9634f142cbb9ad16ebbff1ae4e13e",
+  "prior_protocol.json": "4428c047298972fe4daa6f64b3e6a1f29313c2bf2fa2bffbfe921a727cedeb74",
+  "prior_results.jsonl": "3c306a17f27e17363111a3c388ddcd372599a2a30875cb9ba5c4b37946c85075",
+  "failed_derive.py": "39a86ee6ddb067faa57bf575219f9d6b50ac5bc39964e6e7d4111ba72f8aaa64",
+  "derive.py": "c197a165167acb4024f1f8eeb2ef67220191a06a32c1935d24024f894f9e6d0a",
+  "results.jsonl": "e9ac8f6a790402d99db9bf19a22dcfc2bcea556f293ba21cc06e07fc4cd37a28",
+  "identity.json": "313d34e0056ac58833beebedb4b26a73f1b9251df275574145e0e1245e8d99c4",
+  "verify.py": "3685c68ecbc247a90f9fa5939636e366aa01cc17ab4f1d6562dce6596aaaf902",
+  "readback.json": "59814d27381445f47269e501c4a91a1bb4fa0841529a0f1239d21d3276321ef5",
+  "HANDOFF.md": "72b405b6400d1137133e7c67136cb2c4293beff9034dc088dd288ad3473481b2",
+  "end.json": "afec9dc32d93d85aa44c8c2a0fc41210d98a444e08ba0a6618fe5f1ef323aa0d"
+}

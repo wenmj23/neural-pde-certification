@@ -1,0 +1,15 @@
+{
+  "end_utc": "2026-12-05T20:03:28.535385+00:00",
+  "runs": 4,
+  "cells": 96,
+  "sha256": {
+    "config.json": "c7ae9183d8f5a137f8ec53aa279a6d04fad4587433d45e2f9ff4669bc70f94e1",
+    "driver.py": "1b1dfc6f2127043ee7233f450dd3ac8b257104e49912e450c374b7fc45075444",
+    "previous.jsonl": "7d676b3e8e1dc8bcce720724b409c061b9375b7fdaff2c6bd4eb35610ff7b718",
+    "check.py": "2d5dfb7ae2cd962ef5b1561893890fee679447b1984dfb841b30e9dd3a462298",
+    "results.jsonl": "f9dec87f8d83c697a2e2b5097e8c080511c805821f6f79b20f5344bde2b55c58",
+    "cells.jsonl": "fee98ad47f03b27a5a21ccdafd8abd9bb5fd6cbe9a4205d03461417b040230ba",
+    "HANDOFF.md": "bffae8b49df4800d1968a99bb1fba8437313965ff6587da689b0d36826e303c9",
+    "verify.py": "3130354aa7d01718015caa2ae415717d762c15089ba0ca42ed212d46da810a82"
+  }
+}

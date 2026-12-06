@@ -1,0 +1,25 @@
+{
+  "run_id": "momentpair_20261206_099800ed",
+  "start_utc": "2026-12-06T13:04:56.382735+00:00",
+  "question": "同一批局部重构数据下，constant 和 moment 传播界的差异",
+  "variables": "remainder mode only; moment is research prototype requiring separate proof",
+  "budget": "two networks, 64 cells each, four subinterval K4 each; one prepare and two norm evaluations per network",
+  "thresholds": [
+    "1",
+    "6/5",
+    "3/2"
+  ],
+  "zero_budget": "unknown; protocol control not executed certificate",
+  "precision": 160,
+  "stop": "4 result rows or failure",
+  "prior_hashes": {
+    "config.json": "710a5b39c71246361d51840104fa8b43ba71ad1cf237f180fcbe645e7b6fac4f",
+    "driver.py": "1b1dfc6f2127043ee7233f450dd3ac8b257104e49912e450c374b7fc45075444",
+    "run.py": "f321fec4eafa8a6a9f25257db4cd7cd5eb5b49742dfbf851d23244036c37f2fe",
+    "prior.jsonl": "1eb4dd985d69e08b31b2df0c46667e3a920fb3a7f686400ca45c94c77eba786d",
+    "results.jsonl": "3b05d3e6599d07d692e2382a723ffb5c2487e0142cc70c87981fd8aae49d53c1",
+    "HANDOFF.md": "9b6d120260c2841207ec916691dc5f2abaabb273572a08040a67145f04bdf9a0",
+    "verify.py": "3b370a1e0c9f746c3feef303d37cdba2f0466e4b9bfb42f75a4c112b9cb2176f",
+    "readback.json": "c861912885deaf1510684d02c8236874c4a9247473510c9cb2260635eb372d1b"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "shapechain_20261206_6b00b861",
+  "start_utc": "2026-12-06T15:04:47.493057+00:00",
+  "question": "实际单元四阶导数上界是否经向上余项尺度包围三次形状系数",
+  "precision_bits": 160,
+  "networks": [
+    "depth3_k5_seed17",
+    "depth3_k5_seed27"
+  ],
+  "mesh": 16,
+  "split": 4,
+  "budget": "32 cells, 128 K4 subinterval evaluations, no new network or full norm",
+  "stop": "32 cells or exception",
+  "reason": "same inputs re-evaluated to trace previously unrecorded actual K, not new statistical samples",
+  "input_sha256": {
+    "prior_cells.jsonl": "7fab3ad6d3921e8d647469108ef5aaa82185d3642844f5da7b7d5d6a36f109f3",
+    "prior_protocol.json": "787de443a0f842bb69696f52844e26ef9f60e0ae067a8456c6e97a589f0adf73",
+    "prior_identity.json": "313d34e0056ac58833beebedb4b26a73f1b9251df275574145e0e1245e8d99c4"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "config.json": "0d30b52837f5cf7330f085cf7ad34da3b61a7fb1a36ce23b6862e7077da92e71",
+  "driver.py": "1b1dfc6f2127043ee7233f450dd3ac8b257104e49912e450c374b7fc45075444",
+  "run.py": "ee95b6d12a7ecf73d3ba8ea77ac8c3c3d37bb4f3b7664f940ca90e5304ac9bf9",
+  "results.jsonl": "7d676b3e8e1dc8bcce720724b409c061b9375b7fdaff2c6bd4eb35610ff7b718",
+  "reference.jsonl": "3b05d3e6599d07d692e2382a723ffb5c2487e0142cc70c87981fd8aae49d53c1",
+  "HANDOFF.md": "8fd6e96b33515ec3d2a6a0c2e090ef82dab1c04df8bde204d130c4f54e65e3e2",
+  "verify.py": "ace594cf74a59ba6a589fef326e668607a14c1c60d31510dbc554fe5ace69f45",
+  "readback.json": "86af445df589a514a514fe67dd694fce89fe87533d6387ebd2655f69c56c27c5"
+}

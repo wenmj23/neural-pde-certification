@@ -1,0 +1,45 @@
+{
+  "run_id": "nodebox_20261206_abf28259",
+  "start_utc": "2026-12-06T10:01:27.858183+00:00",
+  "question": "实际冻结网络节点区间输入的三次插值系数角点覆盖",
+  "network": [
+    "depth3_k5_seed17",
+    "depth3_k5_seed27"
+  ],
+  "cells": [
+    0,
+    7,
+    15
+  ],
+  "mesh": 16,
+  "source": [
+    "-7/13",
+    "3/8",
+    "-5/9",
+    "11/17",
+    "-2/7",
+    "1/11"
+  ],
+  "precision_bits": 160,
+  "fixed_budget": "6 cells, 24 residual node evaluations (independent requests), 96 corners, 384 coefficient comparisons; no end-to-end bound",
+  "stop": "finish six cells or fail",
+  "fixture_sha256": "58c6c7532f4bb61d9d6c715cb32be568a103ed2ea2fe249fee6d4bf9b5a910d8",
+  "source_hashes": {
+    "arb_cubic_reconstruction.py": "8d842983e88cfa1b1c9e15c63d85bb527aa1d52d40de1ea576a312075d91026d",
+    "arb_polynomial_forcing.py": "2646b4f2af40d31ee4dff15a7f0544b7b2428ea585de376e95eec5436ce9e074",
+    "arb_deep_network.py": "04df94d74ba823ffe6548a7c944d3081353f1fecfaa767019a04b07509342a13",
+    "arb_certification.py": "da846c6315ede24c3d083b36dcee5b416eb9d732c12eb2b94ea54d36f14a1917",
+    "arb_reconstruction.py": "a42e78ea8d0d432386db744a9687098c661b8c54bf328dbf7ddad16afc69eda5"
+  },
+  "previous_run_hashes": {
+    "protocol.json": "01c76edb6ff2687a54097f17b87fd57fbd39c4f4f6049ab6f925550160593da9",
+    "check.py": "8eb11d9049e9ef94039ebb9ee8d282571186968a70a32eb4063f1113a31299a6",
+    "results.jsonl": "973325462f6c64e91006b6f95b4cbfc2d05aed586cbbd6df11d11c53d6ff5f7f",
+    "intervals.json": "11d361abb269b6ea9b62620520eb5db1cfc93016e7c3ea129e697502aece8f23",
+    "verify.py": "933ed411f4d58bc0edf6c55ad1352933eadda1de91a80b955a28cf29f40d1930",
+    "readback.json": "ec6be2ae004752e27a55b9a0e361c886c285206741b16da4f4c307fdf0aeb5f2",
+    "HANDOFF.md": "808d1414c2defaff432a619964bfc58848fd1b85bb50108ce4ce2052fb2034aa",
+    "end.json": "851f051724c2d27665eaaa15cab22e57852712c533b8720c66661db1a0a6d057"
+  },
+  "remote_commit": "a2a5305254e108107b55944bdaeea7e3dab96a9e"
+}
