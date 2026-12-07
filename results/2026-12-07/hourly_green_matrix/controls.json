@@ -1,0 +1,16 @@
+[
+  {
+    "network": "depth3_k5_seed17",
+    "cell": 8,
+    "coefficient": 0,
+    "node": 0,
+    "detected": true
+  },
+  {
+    "network": "depth3_k5_seed27",
+    "cell": 8,
+    "coefficient": 0,
+    "node": 0,
+    "detected": true
+  }
+]

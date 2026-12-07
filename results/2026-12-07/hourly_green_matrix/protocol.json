@@ -1,0 +1,8 @@
+{
+  "run_id": "greenmatrix_20261207_e8d5c555",
+  "start_utc": "2026-12-07T07:05:01.587376+00:00",
+  "question": "通过分段Green核直接积分重建节点到积分幂系数的矩阵",
+  "budget": "2 networks ×16 cells ×6 coefficients ×49 source nodes = 9408 exact rational matrix comparisons, stop after all or exception",
+  "scope": "零端点重构，三次源项；仅校验线性映射，无新网络",
+  "input_sha256": "ed710b5e6f3379dddea9f9a2458f95a15a643cbf3ca42ae1451a27b1724fd606"
+}
