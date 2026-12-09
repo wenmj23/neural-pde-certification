@@ -1,0 +1,33 @@
+{
+  "run_id": "deepmode_20261209_a71f30cb",
+  "networks": [
+    "depth3_k5_seed17",
+    "depth3_k5_seed27"
+  ],
+  "frequency": 5,
+  "precision_bits": 160,
+  "modes": [
+    "constant",
+    "moment"
+  ],
+  "mesh_split": [
+    [
+      16,
+      4
+    ],
+    [
+      32,
+      2
+    ],
+    [
+      64,
+      1
+    ]
+  ],
+  "per_run_fourth_derivative_calls": 64,
+  "threshold": "1/1000",
+  "timeout_seconds": 60,
+  "stop": "12 runs or error",
+  "change": "constant vs moment on same frozen networks; moment is explicit reproducibility control",
+  "fixture_sha256": "58c6c7532f4bb61d9d6c715cb32be568a103ed2ea2fe249fee6d4bf9b5a910d8"
+}

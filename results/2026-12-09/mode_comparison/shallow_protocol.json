@@ -1,0 +1,27 @@
+{
+  "id": "modecompare_20261209_7e423d0b",
+  "inputs": "existing depth1_k1_seed7; source fixture SHA 58c6c7532f4bb61d9d6c715cb32be568a103ed2ea2fe249fee6d4bf9b5a910d8",
+  "modes": [
+    "constant",
+    "moment"
+  ],
+  "mesh_split": [
+    [
+      16,
+      4
+    ],
+    [
+      32,
+      2
+    ],
+    [
+      64,
+      1
+    ]
+  ],
+  "r4_budget_each": 64,
+  "precision_bits": 160,
+  "stop": "six fixed runs or error; timeout 60s",
+  "difference": "compare remainder modes on same network, previous only moment",
+  "prior_manifest_sha256": "29cd5b609acccc8f9b1771d24fc5330c4b4140ff82c6a07d08cae7e728ca12bf"
+}
