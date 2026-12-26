@@ -1,0 +1,7 @@
+# Keep checksummed inputs byte-identical on Windows and Linux.
+configs/frozen_networks_depth_2026-10-29.json text eol=lf
+results/2026-11-02/new_forcing_study/training_metadata/frozen_networks.json text eol=lf
+results/2026-11-02/new_forcing_study/certificates/*.json text eol=lf
+results/2026-11-02/new_pinn_baselines/accuracy/records.json text eol=lf
+results/2026-12-25/*.json text eol=lf
+results/2026-12-25/profile.csv -text whitespace=cr-at-eol

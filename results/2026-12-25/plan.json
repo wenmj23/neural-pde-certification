@@ -1,0 +1,27 @@
+{
+  "commit": "d4a43f0088861779e3e5515fe9dffb10912fad18",
+  "python": "3.12.16",
+  "os": "Linux",
+  "arch": "x86_64",
+  "flint": "0.9.0",
+  "mpmath": "1.3.0",
+  "poly_fixture_sha256": "28c3c7a9da832b21af635dee344cc25835e5f9fd0e74e5e83301aa0657c83795",
+  "matched_calls": [
+    49,
+    97,
+    193
+  ],
+  "degrees": [
+    2,
+    3
+  ],
+  "bits": 103,
+  "subdivision": 2,
+  "mode": "moment",
+  "shuffle_seed": 20261225,
+  "repeats": 3,
+  "warmup_per_setting": 1,
+  "tolerance": "1/100000",
+  "tightness": "51/50",
+  "scope": "In-process wall time: new model incl. fixture read, verifier, uniform mesh and certify; excludes checking, training, references, interpreter startup and JSON export. Timer trials are serial."
+}
